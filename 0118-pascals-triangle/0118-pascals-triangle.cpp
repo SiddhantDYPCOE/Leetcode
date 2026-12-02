@@ -1,5 +1,5 @@
 class Solution {
-public:
+private:
     vector<int> generateRow(int row){
         long long ans=1;
         vector<int> ansRow;
@@ -9,8 +9,10 @@ public:
             ans=ans/col;
             ansRow.push_back(ans);
         }
+
         return ansRow;
     }
+public:
     vector<vector<int>> generate(int numRows) {
         vector<vector<int>> ans;
         for(int i=1;i<=numRows;i++){
