@@ -1,23 +1,24 @@
 class Solution {
 public:
     int dominantIndex(vector<int>& nums) {
-        int maxLimit=0;
-        int maxNum=INT_MIN;
+        int maxNum1=INT_MIN;
+        int maxNum2=INT_MIN;
         int maxIdx=NULL;
-        for(int j=0;j<nums.size();j++){
-            if(nums[j]>maxNum){
-                maxNum=nums[j];
-                maxIdx=j;
+        for(int i =0;i<nums.size();i++){
+            if(nums[i]>maxNum1){
+                maxNum2=maxNum1;
+                maxNum1=nums[i];
+                maxIdx=i;
             }
-            maxLimit=maxNum/2;
+            else if(nums[i]>maxNum2){
+                maxNum2=nums[i];
+            }
         }
 
-        for(int i=0;i<nums.size();i++){
-            
-            if(i!=maxIdx && nums[i]>maxLimit){
-                return -1;
-            }
+        if(maxNum1>=maxNum2*2){
+            return maxIdx;
         }
-        return maxIdx;
+
+        return -1;
     }
 };
