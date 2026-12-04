@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0048-rotate-image) |
+| [0067-add-binary](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0231-power-of-two) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0231-power-of-two) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0067-add-binary](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0067-add-binary) |
 | [0127-word-ladder](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0127-word-ladder) |
 | [0424-longest-repeating-character-replacement](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -345,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0067-add-binary) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Bubble Sort
 |  |
