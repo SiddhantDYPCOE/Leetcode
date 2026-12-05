@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0008-string-to-integer-atoi](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0008-string-to-integer-atoi) |
 | [0067-add-binary](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0127-word-ladder) |
