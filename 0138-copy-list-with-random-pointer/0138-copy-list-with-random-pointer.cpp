@@ -31,7 +31,7 @@ public:
         Node* headA = head;
         Node* headB = head->next;
 
-        while (headA != nullptr && headB != nullptr) {
+        while (headA != nullptr) {
             if (headA->random != nullptr) {
                 headB->random = headA->random->next;
             } else {
