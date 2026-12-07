@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0705-design-hashset](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0705-design-hashset) |
 | [0904-fruit-into-baskets](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0498-diagonal-traverse) |
 | [0542-01-matrix](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0542-01-matrix) |
 | [0561-array-partition](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0561-array-partition) |
+| [0705-design-hashset](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0860-lemonade-change](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0860-lemonade-change) |
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0173-binary-search-tree-iterator) |
+| [0705-design-hashset](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0707-design-linked-list) |
 ## Iterator
 |  |
@@ -437,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0705-design-hashset](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0707-design-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -447,4 +451,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
