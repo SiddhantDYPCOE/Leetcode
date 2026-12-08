@@ -1,22 +1,21 @@
 class Solution {
 public:
     bool isAnagram(string s, string t) {
-        if(s.length()!=t.length()){
+        unordered_map<char,int> ms;
+        unordered_map<char,int> mt;
+
+        if (s.length() != t.length()) {
             return false;
         }
-
-        vector<int> freq(26);
-        for(int i =0;i<s.length();i++){
-            freq[s[i]-'a']++;
+        for(int i=0;i<s.length();i++){
+            ms[s[i]]++;
         }
-        for(int i =0;i<t.length();i++){
-            freq[t[i]-'a']--;
+        for(int i=0;i<s.length();i++){
+            mt[t[i]]++;
         }
-        for(int ele : freq){
-            if(ele>0){
-                return false;
-            }
-        }   
-        return true;
+        if(ms==mt){
+            return true;
+        }
+        return false;
     }
 };
