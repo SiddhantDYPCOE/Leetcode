@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0118-pascals-triangle) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0036-valid-sudoku) |
+| [0045-jump-game-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0053-maximum-subarray) |
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0561-array-partition) |
