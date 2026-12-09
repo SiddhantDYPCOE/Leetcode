@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0705-design-hashset](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0706-design-hashmap) |
+| [0771-jewels-and-stones](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -316,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0771-jewels-and-stones](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0771-jewels-and-stones) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Bidirectional Search
 |  |
