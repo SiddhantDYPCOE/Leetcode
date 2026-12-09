@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0036-valid-sudoku](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0049-group-anagrams) |
 | [0127-word-ladder](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0127-word-ladder) |
 | [0138-copy-list-with-random-pointer](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0027-remove-element) |
+| [0036-valid-sudoku](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0053-maximum-subarray) |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0054-spiral-matrix) |
 | [0130-surrounded-regions](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0130-surrounded-regions) |
