@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0412-fizz-buzz) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 ## Bit Manipulation
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0326-power-of-three) |
 ## Hash Table
 |  |
 | ------- |
