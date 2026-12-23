@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0412-fizz-buzz) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -526,4 +528,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0164-maximum-gap) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
