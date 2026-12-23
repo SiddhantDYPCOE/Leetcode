@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0155-min-stack](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0234-palindrome-linked-list](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0705-design-hashset](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0706-design-hashmap) |
