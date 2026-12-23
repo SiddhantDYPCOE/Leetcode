@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0412-fizz-buzz) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0268-missing-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Recursion
 |  |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
@@ -181,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0455-assign-cookies) |
@@ -227,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -270,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0209-minimum-size-subarray-sum](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0268-missing-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0450-delete-node-in-a-bst](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [0658-find-k-closest-elements](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0658-find-k-closest-elements) |
