@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0232-implement-queue-using-stacks](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0739-daily-temperatures) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0326-power-of-three) |
+| [0394-decode-string](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0394-decode-string) |
 ## Hash Table
 |  |
 | ------- |
@@ -372,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0394-decode-string](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
