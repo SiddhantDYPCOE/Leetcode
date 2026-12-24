@@ -5,7 +5,7 @@ public:
         unordered_map<int, int> mpp;
 
         st.push(0);
-        for(int i=1;i<nums2.size();i++){
+        for(int i=0;i<nums2.size();i++){
             while(true){
                 if(st.empty()){
                     st.push(i);
