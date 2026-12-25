@@ -51,6 +51,7 @@ public:
             tail=nullptr;
         }else{
             head=head->next;
+            tail->next=head;
         }
 
         count--;
