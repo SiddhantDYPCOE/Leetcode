@@ -1,30 +1,36 @@
 class Solution {
 public:
     vector<int> kWeakestRows(vector<vector<int>>& mat, int k) {
-        vector<pair<int,int>> list;
-        int row=mat.size();
-        int col=mat[0].size();
-        for(int i=0;i<row;i++){
+        priority_queue<pair<int,int>, vector<pair<int,int>>> pq;
+
+        for(int i=0;i<mat.size();i++){
+            int l=0;
+            int r=mat[0].size();
             int soldier=0;
-            for(int j=0;j<col;j++){
-                if(mat[i][j]==0){
-                    break;
+            while(l<r){
+                int mid=l+(r-l)/2;
+
+                if(mat[i][mid]==0){
+                    r=mid;
+                }else{
+                    l=mid+1;
                 }
-                soldier++;
+
             }
+            soldier=l;
 
-            list.push_back({soldier, i});
+            pq.push({soldier, i});
+            if(pq.size()>k){
+                pq.pop();
+            } 
         }
 
-        sort(list.begin(),list.end(), [](pair<int, int> a, pair<int, int> b){
-            return a.first == b.first ? a.second < b.second : a.first < b.first;
-        });
-
-        vector<int> res(k);
-        for(int i=0;i<res.size();i++){
-            res[i]=list[i].second;
+        vector<int> op(k);
+        for(int i = k-1; i >= 0; i--) {
+            op[i] = pq.top().second;
+            pq.pop();
         }
 
-        return res;
+        return op;
     }
 };
