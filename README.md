@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1642-furthest-building-you-can-reach](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Backtracking
 |  |
@@ -462,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0561-array-partition) |
 | [0860-lemonade-change](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0860-lemonade-change) |
+| [1642-furthest-building-you-can-reach](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1642-furthest-building-you-can-reach) |
 ## Quicksort
 |  |
 | ------- |
@@ -595,6 +597,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1642-furthest-building-you-can-reach](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/1642-furthest-building-you-can-reach) |
 ## Bucket Sort
 |  |
 | ------- |
