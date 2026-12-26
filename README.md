@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0268-missing-number) |
+| [0295-find-median-from-data-stream](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0414-third-maximum-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0414-third-maximum-number) |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0232-implement-queue-using-stacks](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [0295-find-median-from-data-stream](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0622-design-circular-queue](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0622-design-circular-queue) |
 | [0705-design-hashset](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0706-design-hashmap) |
@@ -443,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0295-find-median-from-data-stream](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0344-reverse-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0455-assign-cookies) |
@@ -587,6 +590,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0658-find-k-closest-elements](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0973-k-closest-points-to-origin) |
@@ -634,6 +638,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0901-online-stock-span](https://github.com/SiddhantDYPCOE/Leetcode/tree/master/0901-online-stock-span) |
 ## Geometry
 |  |
